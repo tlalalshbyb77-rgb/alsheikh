@@ -169,43 +169,41 @@ const PRODUCT_DATA = {
     order: 5,
     unit: 'kg',
     products: [
-      { order: 1, name: 'شوكولاتة مشكلة 1', price: 65, image: 'images/شوكلاتة/شكلاطة1.webp' },
-      { order: 2, name: 'شوكولاتة مشكلة 2', price: 95, image: 'images/شوكلاتة/شكلاطة2.webp' },
-      { order: 3, name: 'شوكولاتة مشكلة 3', price: 100, image: 'images/شوكلاتة/شكلاطة4.webp' },
-      { order: 4, name: 'شوكولاتة مشكلة 4', price: 65, image: 'images/شوكلاتة/شكلاطة5.webp' },
-      { order: 5, name: 'شوكولاتة مشكلة 5', price: 55, image: 'images/شوكلاتة/شكلاطة6.webp' },
-      { order: 6, name: 'شوكولاتة إيطالية وردي', price: 95, image: 'images/شوكلاتة/شكلاطة ايطالية وردي.webp' },
-      { order: 7, name: 'شوكولاتة فرحتي', price: 40, image: 'images/شوكلاتة/شكلاطة فرحتي.webp' },
-      { order: 8, name: 'شوكولاتة ميلبون', price: 100, image: 'images/شوكلاتة/شكللاطة ميلبون .webp' },
-      { order: 9, name: 'شوكولاتة ميلبون أصابع', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون أصابع.webp' },
-      { order: 10, name: 'شوكولاتة ميلبون بسكويت', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون بسكويت.webp' },
-      { order: 11, name: 'شوكولاتة ميلبون زرقاء', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون زرقاء.webp' },
-      { order: 12, name: 'شوكولاتة ميلبون كراميل ولوز', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون كراميل ولوز.webp' },
-      { order: 13, name: 'شوكولاتة ميلبون كيندر', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون كيندر.webp' },
-      { order: 14, name: 'شوكولاتة ميلبون وردة', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون وردة.webp' },
-      { order: 15, name: 'شوكولاتة ميلبون وردي', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون وردي.webp' },
+      { order: 1, name: 'شوكولاتة ميلبون ديزاير', price: 65, image: 'images/شوكلاتة/شوكولاتة ميلبون ديزاير.webp' },
+      { order: 2, name: 'شوكولاتة ميلبون', price: 100, image: 'images/شوكلاتة/شكللاطة ميلبون .webp' },
+      { order: 3, name: 'شوكولاتة ميلبون أصابع', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون أصابع.webp' },
+      { order: 4, name: 'شوكولاتة ميلبون بسكويت', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون بسكويت.webp' },
+      { order: 5, name: 'Melbon Baby Boy', price: 100, image: 'images/شوكلاتة/Melbon Baby Boy.webp' },
+      { order: 6, name: 'شوكولاتة ميلبون كراميل ولوز', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون كراميل ولوز.webp' },
+      { order: 7, name: 'شوكولاتة ميلبون كيندر', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون كيندر.webp' },
+      { order: 8, name: 'شوكولاتة ميلبون وردة', price: 100, image: 'images/شوكلاتة/شكلاطة ميلبون وردة.webp' },
+      { order: 9, name: 'Melbon Baby Girl', price: 100, image: 'images/شوكلاتة/Melbon Baby Girl.webp' },
+      { order: 10, name: 'شوكولاتة لايكا الإيطالية', price: 95, image: 'images/شوكلاتة/شوكولاتة لايكا الإيطالية.webp' },
+      { order: 11, name: '(توزيعات مواليد بنات) - Laica Baby Girl', price: 95, image: 'images/شوكلاتة/Laica Baby Girl.webp' },
+      { order: 12, name: 'شوكولاتة سويت مومنتس بالبندق', price: 65, image: 'images/شوكلاتة/شوكولاتة سويت مومنتس بالبندق.webp' },
+      { order: 13, name: 'شوكولاتة فانيلي ترافلز', price: 100, image: 'images/شوكلاتة/شوكولاتة فانيلي ترافلز.webp' },
+      { order: 14, name: 'شوكولاتة فرحتي', price: 40, image: 'images/شوكلاتة/شكلاطة فرحتي.webp' },
     ],
   },
   'لوزيات': {
     order: 7,
     unit: 'piece',
     products: [
-      { order: 1, name: 'لوزيات 1', price: 4, image: 'images/لوزيات/1.webp' },
-      { order: 2, name: 'لوزيات 2', price: 4, image: 'images/لوزيات/2.webp' },
-      { order: 3, name: 'لوزيات 3', price: 4, image: 'images/لوزيات/3.webp' },
-      { order: 4, name: 'لوزيات 4', price: 4, image: 'images/لوزيات/4.webp' },
-      { order: 5, name: 'لوزيات 5', price: 4, image: 'images/لوزيات/5.webp' },
-      { order: 6, name: 'لوزيات 6', price: 3, image: 'images/لوزيات/6.webp' },
-      { order: 7, name: 'لوزيات 7', price: 3, image: 'images/لوزيات/7.webp' },
-      { order: 8, name: 'لوزيات 8', price: 4, image: 'images/لوزيات/8.webp' },
-      { order: 9, name: 'لوزيات 9', price: 4, image: 'images/لوزيات/9.webp' },
-      { order: 10, name: 'لوزيات 10', price: 7, image: 'images/لوزيات/10.webp' },
-      { order: 11, name: 'لوزيات 11', price: 4, image: 'images/لوزيات/11.webp' },
-      { order: 12, name: 'لوزيات 12', price: 2, image: 'images/لوزيات/12.webp' },
-      { order: 13, name: 'لوزيات 13', price: 4, image: 'images/لوزيات/13.webp' },
-      { order: 14, name: 'لوزيات 14', price: 5, image: 'images/لوزيات/14.webp' },
-      { order: 15, name: 'لوزيات 15', price: 3, image: 'images/لوزيات/15.webp' },
-      { order: 16, name: 'لوزيات 16', price: 2, image: 'images/لوزيات/16.webp' },
+      { order: 1, name: 'أصابع شوكولاتة بحشوة الكيك المقرمش', price: 4, image: 'images/لوزيات/أصابع شوكولاتة بحشوة الكيك المقرمش.webp' },
+      { order: 2, name: 'برالين شوكولاتة بيضاء بحشوة الفستق', price: 4, image: 'images/لوزيات/برالين شوكولاتة بيضاء بحشوة الفستق.webp' },
+      { order: 3, name: 'برالين شوكولاتة داكنة ثلاثي', price: 4, image: 'images/لوزيات/برالين شوكولاتة داكنة ثلاثي.webp' },
+      { order: 4, name: 'برالين شوكولاتة داكنة', price: 4, image: 'images/لوزيات/برالين شوكولاتة داكنة.webp' },
+      { order: 5, name: 'تارت شوكولاتة السنيكرز', price: 4, image: 'images/لوزيات/تارت شوكولاتة السنيكرز.webp' },
+      { order: 6, name: 'تارت شوكولاتة الكيندر', price: 4, image: 'images/لوزيات/تارت شوكولاتة الكيندر.webp' },
+      { order: 7, name: 'تارت شوكولاتة اللوتس', price: 4, image: 'images/لوزيات/تارت شوكولاتة اللوتس.webp' },
+      { order: 8, name: 'تارت شوكولاتة بيضاء بحشوة الكراميل', price: 4, image: 'images/لوزيات/تارت شوكولاتة بيضاء بحشوة الكراميل.webp' },
+      { order: 9, name: 'ترافل شوكولاتة بالكراميل', price: 4, image: 'images/لوزيات/ترافل شوكولاتة بالكراميل.webp' },
+      { order: 10, name: 'شوكولاتة بحشوة اللوتس وكريمة الشوكولاتة', price: 4, image: 'images/لوزيات/شوكولاتة بحشوة اللوتس وكريمة الشوكولاتة.webp' },
+      { order: 11, name: 'شوكولاتة بيضاء بحشوة الفستق والكراميل', price: 4, image: 'images/لوزيات/شوكولاتة بيضاء بحشوة الفستق والكراميل.webp' },
+      { order: 12, name: 'شوكولاتة بيضاء بحشوة الفستق', price: 4, image: 'images/لوزيات/شوكولاتة بيضاء بحشوة الفستق.webp' },
+      { order: 13, name: 'قطع شوكولاتة داكنة', price: 4, image: 'images/لوزيات/قطع شوكولاتة داكنة.webp' },
+      { order: 14, name: 'قوالب شوكولاتة بحشوة كريمة الشوكولاتة', price: 4, image: 'images/لوزيات/قوالب شوكولاتة بحشوة كريمة الشوكولاتة.webp' },
+      { order: 15, name: 'كرانشي شوكولاتة', price: 4, image: 'images/لوزيات/كرانشي شوكولاتة.webp' },
     ],
   },
 };
@@ -217,13 +215,19 @@ const FAMILY_ORDER = {
   كيكات: { كيكات: 1, كنافة: 2, مالفي: 3, 'ميني كيك': 4, باسطي: 5 },
   حوافظ: { لويزة: 1, سابلي: 2, كوكيز: 3, قرينات: 4, أصابع: 5, كعك: 6, غريبات: 7, مملحات: 8, حافظات: 9, مقروض: 10, 'أصناف متنوعة': 99 },
   'حلويات بالقطعة': { 'حلويات بالقطعة': 1 },
-  شوكولاتة: { شوكولاتة: 1 },
+  شوكولاتة: { ميلبون: 1, لايكا: 2, 'سويت مومنتس': 3, فانيلي: 4, فرحتي: 5 },
   لوزيات: { لوزيات: 1 },
 };
 
 function getProductFamily(category, name) {
   if (category === 'حلويات بالقطعة') return 'حلويات بالقطعة';
-  if (category === 'شوكولاتة') return 'شوكولاتة';
+  if (category === 'شوكولاتة') {
+    if (name.includes('ميلبون') || /melbon/i.test(name)) return 'ميلبون';
+    if (name.includes('لايكا') || /laica/i.test(name)) return 'لايكا';
+    if (name.includes('سويت مومنتس')) return 'سويت مومنتس';
+    if (name.includes('فانيلي')) return 'فانيلي';
+    if (name.includes('فرحتي')) return 'فرحتي';
+  }
   if (category === 'لوزيات') return 'لوزيات';
   if (category === 'كيكات') {
     if (name.startsWith('كيكة')) return 'كيكات';
@@ -311,6 +315,7 @@ function createMenuItems() {
         price: product.price,
         unit: product.unit || data.unit,
         image: product.image,
+        badge: product.badge || '',
         family: getProductFamily(category, product.name),
         searchText: normalizeSearchText(`${product.name} ${category}`),
       };
@@ -331,6 +336,10 @@ const elements = {
   categories: document.querySelector('#categories'),
   search: document.querySelector('#search'),
   empty: document.querySelector('#empty'),
+  imageModal: document.querySelector('#image-modal'),
+  imageModalPhoto: document.querySelector('#image-modal-photo'),
+  imageModalTitle: document.querySelector('#image-modal-title'),
+  imageModalClose: document.querySelector('#image-modal-close'),
   cartToggle: document.querySelector('#cart-toggle'),
   cartPanel: document.querySelector('#cart-panel'),
   cartClose: document.querySelector('#cart-close'),
@@ -363,6 +372,7 @@ let searchTimer;
 let menuRenderFrame;
 let renderedMenuKey = '';
 let renderedMenuItemIds = [];
+let lastFocusedElement;
 
 // ---------------------------------------------------------------------------
 // دوال مساعدة
@@ -550,7 +560,7 @@ function createImageMarkup(item) {
   const altText = imageSource ? item.name : 'شعار الشيخ للحلويات';
   const fallbackClass = imageSource ? '' : ' is-logo-fallback';
 
-  return `<img data-product-image src="${escapeHtml(imagePath)}" alt="${escapeHtml(altText)}" class="${fallbackClass.trim()}" width="640" height="640" loading="lazy" decoding="async">`;
+  return `<button class="image-zoom" type="button" data-action="zoom" data-id="${escapeHtml(item.id)}" aria-label="تكبير صورة ${escapeHtml(item.name)}"><img data-product-image src="${escapeHtml(imagePath)}" alt="${escapeHtml(altText)}" class="${fallbackClass.trim()}" width="640" height="640" loading="lazy" decoding="async"></button>`;
 }
 
 function createQuantityControl(item) {
@@ -583,7 +593,7 @@ function createMenuCard(item) {
 
   return `
     <article class="item">
-      <div class="item-photo">${createImageMarkup(item)}</div>
+      <div class="item-photo">${createImageMarkup(item)}${item.badge ? `<span class="item-badge">${escapeHtml(item.badge)}</span>` : ''}</div>
       <div class="item-body">
         <span class="item-category">${escapeHtml(item.category)}</span>
         <h3>${escapeHtml(item.name)}</h3>
@@ -666,6 +676,28 @@ function requestMenuRender() {
     renderMenu();
     menuRenderFrame = undefined;
   });
+}
+
+function openImageModal(item) {
+  if (!elements.imageModal || !item) return;
+
+  lastFocusedElement = document.activeElement;
+  elements.imageModalPhoto.src = item.image;
+  elements.imageModalPhoto.alt = item.name;
+  elements.imageModalTitle.textContent = item.name;
+  elements.imageModal.hidden = false;
+  elements.imageModal.setAttribute('aria-hidden', 'false');
+  elements.imageModalClose.focus();
+}
+
+function closeImageModal() {
+  if (!elements.imageModal || elements.imageModal.hidden) return;
+
+  elements.imageModal.hidden = true;
+  elements.imageModal.setAttribute('aria-hidden', 'true');
+  elements.imageModalPhoto.removeAttribute('src');
+  elements.imageModalPhoto.alt = '';
+  lastFocusedElement?.focus?.();
 }
 
 function renderCart() {
@@ -913,6 +945,11 @@ elements.grid.addEventListener('click', event => {
   const item = getItemById(button.dataset.id);
   if (!item) return;
 
+  if (button.dataset.action === 'zoom') {
+    openImageModal(item);
+    return;
+  }
+
   if (button.dataset.action === 'inquire') {
     const message = `مرحبًا، أريد معرفة سعر صنف ${item.name} من ${SITE_SETTINGS.orderBusinessName}.`;
     window.open(
@@ -972,7 +1009,15 @@ elements.cartItems.addEventListener('click', event => {
 elements.cartToggle.addEventListener('click', openCart);
 elements.cartClose.addEventListener('click', closeCart);
 elements.backdrop.addEventListener('click', closeCart);
+elements.imageModalClose.addEventListener('click', closeImageModal);
+elements.imageModal.addEventListener('click', event => {
+  if (event.target === elements.imageModal) closeImageModal();
+});
 document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !elements.imageModal.hidden) {
+    closeImageModal();
+    return;
+  }
   if (event.key === 'Escape' && elements.cartPanel.classList.contains('open')) closeCart();
 
   if (event.key !== 'Tab' || !elements.cartPanel.classList.contains('open')) return;
